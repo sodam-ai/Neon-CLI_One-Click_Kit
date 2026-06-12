@@ -19,6 +19,25 @@ Neon is a free serverless Postgres (cloud database) service; `neonctl` is the sm
 
 ---
 
+## 🧰 Prerequisites (software you need)
+
+**Required (that's all):**
+- **Windows 10 or 11** — PowerShell is built in, **no separate install needed.**
+- **Internet connection** — for install and login.
+- **A web browser** — for login. The built-in **Edge** is enough (Chrome etc. also fine).
+
+**No need to pre-install (the kit handles it):**
+- **Node.js** — if present, the `npm` method is used; if not, the kit installs a **standalone binary (.exe)**. **No pre-install required.**
+
+**Optional (only for specific features):**
+- **Node.js 18+** — for `12) quick auto setup (init)` (auto-satisfied if installed via npm).
+- **Claude Code** — for `11) AI integration (MCP)`.
+
+**Account:**
+- **A Neon account** — free; if you don't have one, you can sign up right from the `3) login` screen.
+
+---
+
 ## 📁 Files
 
 | Double-click | What it does | When |
