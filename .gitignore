@@ -1,0 +1,39 @@
+# --- Neon CLI One-Click Kit : ignore ---
+
+# 다운로드된 독립 실행 파일 / 바이너리 (저장소에 넣지 않음)
+*.exe
+bin/
+lib/bin/
+
+# 로그 / 임시 / 백업
+*.log
+*.tmp
+*.bak
+path-backup.txt
+install-method.txt
+install-path.txt
+
+# 키트가 만드는 로컬 데이터(혹시 폴더 안에 생길 경우)
+neon-cli-one-click-kit/
+
+# AI 코딩 도구 부산물
+.omc/
+.todos-report.md/
+.complexity-log.md
+.pair-programming-session.md
+.plugin-config/
+.remember/
+.browser-pilot/
+
+# OS / 에디터
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 비밀값은 절대 커밋 금지
+.env
+.env.*
+*.key
+credentials.json
